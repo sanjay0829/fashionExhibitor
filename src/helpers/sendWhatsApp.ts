@@ -87,7 +87,7 @@ export async function SendWhatApp(id: string): Promise<ApiResponse> {
 
     const mobileNumber = userData.country_code + userData.mobile;
     const payload = {
-      templateName: "dfc_buyer_confirmation",
+      templateName: "dfc_buyer_conf",
       language: "en",
       to: mobileNumber,
       //fileUrl: `https://groupthink.events/delhifashion/${userData.reg_no}.jpg`,
