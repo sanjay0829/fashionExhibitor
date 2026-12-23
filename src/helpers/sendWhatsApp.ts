@@ -95,7 +95,11 @@ export async function SendWhatApp(id: string): Promise<ApiResponse> {
         name: `${userData.reg_no}.jpg`,
         body: finalBase64,
       },
-      templateVariables: [userData.name, userData.reg_no],
+      templateVariables: [
+        userData.name,
+        userData.reg_no,
+        "11th Jan to 12th Jan 2027",
+      ],
     };
 
     const response = await axios.post(
